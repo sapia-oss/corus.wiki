@@ -87,9 +87,9 @@
 * Fixed bug in resume command of Corus command-line interface.
  
 **2012-09-27: Corus 3.0 Released** 
-*Email alerts, 
-*Property includes, 
-*Built upon Sapia's Ubik 3.0.
+* Email alerts, 
+* Property includes, 
+* Built upon Sapia's Ubik 3.0.
 
 **2011-10-18: New Corus release 2.1.3**
 * Tomcat integration 
