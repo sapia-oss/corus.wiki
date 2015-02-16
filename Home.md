@@ -14,4 +14,4 @@ It is ready.
 
 See the [website](http://www.sapia-oss.org/projects/corus/index.html) for more. 
 
-**DOWNLOAD** Corus from [Mediafire](https://www.mediafire.com/folder/v55q0gaqvvbda/corus). 
+**[DOWNLOAD](https://www.mediafire.com/folder/v55q0gaqvvbda/corus)** Corus.
