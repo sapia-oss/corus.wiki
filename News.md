@@ -1,8 +1,8 @@
 **2015-01-22: Corus 4.5.2 Released**
-* Added publishing of REST resources under SSL only (configurable, deactivated by default)
+* Added publishing of REST resources under SSL only (configurable, deactivated by default) - see the [doc](http://www.sapia-oss.org/projects/corus/rest.html#SSL-enforcing).
 * Added optional enforcement of authentication for all REST resources (disabled by default).
-* Fixed issue #7 (security glitch)
-* Fixed issue #5 (sorting of files in Corus web console)
+* Fixed issue #7 (security glitch).
+* Fixed issue #5 (sorting of files in Corus web console).
 
 **2015-01-22: Corus 4.5.1 Released**
 * Bug fixes related to empty value properties and retry attempts for killing processes 
