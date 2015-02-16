@@ -1,4 +1,4 @@
-Welcome to Corus. Here's what it's about:
+Welcome to Corus.
 
 * Scale JVM-based applications as is, without conforming to a complex programming model.
 * Centrally manage distributed JVMs on commodity hardware, using Linux-like commands, allowing for clustered deployment and process execution.
