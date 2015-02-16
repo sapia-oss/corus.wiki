@@ -1,1 +1,1 @@
-Welcome to the corus wiki!
+Get the Corus distribution on [Mediafire](https://www.mediafire.com/folder/v55q0gaqvvbda/corus). 
