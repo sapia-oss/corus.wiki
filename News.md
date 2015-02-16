@@ -1,6 +1,7 @@
 **2015-01-22: Corus 4.5.2 Released**
 * Added publishing of REST resources under SSL only (configurable, deactivated by default) - see the [doc](http://www.sapia-oss.org/projects/corus/rest.html#SSL-enforcing).
 * Added optional enforcement of authentication for all REST resources (disabled by default).
+* Now sending kill -15 signal to process when it does not "seem" to response to softkill from Corus. The ultimate kill when all attempts have failed will still be kill -9.
 * Fixed issue #7 (security glitch).
 * Fixed issue #5 (sorting of files in Corus web console).
 
