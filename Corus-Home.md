@@ -1,41 +1,48 @@
-    2015-01-22: Corus 4.5.1 Released
-        Bug fixes related to empty value properties and retry attempts for killing processes 
+** 2015-01-22: Corus 4.5.1 Released **
+* Bug fixes related to empty value properties and retry attempts for killing processes 
 
-    2015-01-18: Corus 4.5 Released
-        Rest API
-        Authentication / Authorization (for write/execute/deploy operations on REST API)
-            Role management
-            Application key management
-            SSL support 
-        Dynamic domain change (CLI: cluster domain new_domain)
-        Dynamic repository role change (CLI: cluster repo new_role)
-        New 'alias' command
-        Added support for property categories (conf add -p ... -c my_category)
-        Improved variable interpolation
-            Added support for using env. variables in corus.xml
-            Process properties kept in Corus (conf add -p...) that contain variables will be interpolated prior to JVM launch.
-            Added 'conf load' command: loads properties kept on the Corus server into the CLI, for variable interpolation on the client side (this means properties kept in Corus can be used for variable interpolation within client-side scripts. See the 'script', 'match' and 'ripple' commands). 
-        'undeploy' command now supports up to a certain number of distributions that should be kept as backups - in case of rollback (CLI example: undeploy all -backup 1).
-        Added support for ".profile.corus" that can optionally be stored under HOME/.corus. This allows adding commands to be executed at each CLI startup.
-        Bug Fixes
-            Switched back process stdout and stderr redirection to non-rolling file implementation (to workaround Tomcat-related glitch that leaves rolling files empty) 
-    2015-01-08: Corus 4.4.3 Released
-        Fixed issue related to SVN to Git migration 
-    2015-01-07: Corus 4.4.2 Released
-        Fixed issue with Java 8 integration 
-    2014-11-16: Corus 4.3
-        Improved clustering protocol
-        Added documentation for ‘port release’ (command existed, but was undocumented)
-        Removed dependency on JDBM library (used for Corus DB) given observed glitches with persistence (JDBM is a +10 years-old library which had not been updated since). Switched to MapDB.
-        Added automatic pull from repo clients when reconnection to Avis is detected (scenario: if Avis is down when a repo client is started, the client will sync with repo servers when Avis comes back up). 
-    2014-10-21: Corus 4.3 Released
-        Added 'match' command to Corus CLI 
-    2014-09-09: Corus 4.2.4 Released
-        Fixed bug: sym links would not be correctly displayed under Windows in Corus console's file system view 
-    2014-09-05: Corus 4.2.3 Released
-        Added support for resolving environment variables in corus.xml
-        Now passing corus.server.host.name system property to launched processes 
-    2014-08-14: Corus 4.2.2 Released
+** 2015-01-18: Corus 4.5 Released **
+* Rest API
+* Authentication / Authorization (for write/execute/deploy operations on REST API)
+* Role management
+  * Application key management
+  * SSL support 
+* Dynamic domain change (CLI: cluster domain new_domain)
+* Dynamic repository role change (CLI: cluster repo new_role)
+* New 'alias' command
+* Added support for property categories (conf add -p ... -c my_category)
+* Improved variable interpolation
+* Added support for using env. variables in corus.xml
+* Process properties kept in Corus (conf add -p...) that contain variables will be interpolated prior to JVM launch.
+* Added 'conf load' command: loads properties kept on the Corus server into the CLI, for variable interpolation on the client side (this means properties kept in Corus can be used for variable interpolation within client-side scripts. See the 'script', 'match' and 'ripple' commands). 
+* 'undeploy' command now supports up to a certain number of distributions that should be kept as backups - in case of rollback (CLI example: undeploy all -backup 1).
+* Added support for ".profile.corus" that can optionally be stored under HOME/.corus. This allows adding commands to be executed at each CLI startup.
+* Bug Fixes
+  * Switched back process stdout and stderr redirection to non-rolling file implementation (to workaround Tomcat-related glitch that leaves rolling files empty) 
+    
+** 2015-01-08: Corus 4.4.3 Released **
+* Fixed issue related to SVN to Git migration 
+
+** 2015-01-07: Corus 4.4.2 Released ** 
+* Fixed issue with Java 8 integration 
+
+** 2014-11-16: Corus 4.3 **
+* Improved clustering protocol
+* Added documentation for ‘port release’ (command existed, but was undocumented)
+* Removed dependency on JDBM library (used for Corus DB) given observed glitches with persistence (JDBM is a +10 years-old library which had not been updated since). Switched to MapDB.
+* Added automatic pull from repo clients when reconnection to Avis is detected (scenario: if Avis is down when a repo client is started, the client will sync with repo servers when Avis comes back up). 
+  
+** 2014-10-21: Corus 4.3 Released **
+* Added 'match' command to Corus CLI 
+
+** 2014-09-09: Corus 4.2.4 Released **
+* Fixed bug: sym links would not be correctly displayed under Windows in Corus console's file system view 
+ 
+** 2014-09-05: Corus 4.2.3 Released **
+* Added support for resolving environment variables in corus.xml
+* Now passing corus.server.host.name system property to launched processes 
+
+** 2014-08-14: Corus 4.2.2 Released **
         Fixed bug on exec -e -cluster where -cluster option would not be recognized
         Fixed  Issue #17  (single host info display through 'host' command) 
     2014-08-05: Corus 4.2.1 Released
