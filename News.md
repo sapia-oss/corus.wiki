@@ -1,5 +1,5 @@
 **2015-09-15: Corus 4.5.3 Released**
-* Fixed bug where Content-Length was not set properly on REST responses
+* Fixed bug where Content-Length was not set properly on REST responses, causing issues with certain clients.
 
 **2015-02-15: Corus 4.5.2 Released**
 * Added publishing of REST resources under SSL only (configurable, deactivated by default) - see the [doc](http://www.sapia-oss.org/projects/corus/rest.html#SSL-enforcing).
