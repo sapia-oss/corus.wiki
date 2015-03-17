@@ -1,7 +1,21 @@
-**2015-09-15: Corus 4.5.3 Released**
+**2015-03-16: Corus 4.6 Released**
+* New Features:
+  * Packaged deployment script support (deployment scripts executed on the server-side: pre-deploy, post-deploy, rollback)
+  * Improved clustering protocol: heartbeat response relayed by spanning tree nodes
+  * Archiving/unarchiving support (allows saving state in the advent of rollback)
+  * Consul integration. See https://consul.io/
+  * Added file download to Corus web UI (https://github.com/sapia-oss/corus/issues/11)
+  * Added rollback command
+  * Added REST API support for new functionality (archive/unarchive, rollback)
+* Bug fixes:
+  * Added support for -clear option for conf add -t (https://github.com/sapia-oss/corus/issues/18)
+  * Added support for -f option for conf add -p (https://github.com/sapia-oss/corus/issues/17) 
+  * Fixed issue with process properties containing space (https://github.com/sapia-oss/corus/issues/12)
+
+**2015-02-15: Corus 4.5.3 Released**
 * Fixed bug where Content-Length was not set properly on REST responses, causing issues with certain clients.
 
-**2015-02-15: Corus 4.5.2 Released**
+**2015-02-09: Corus 4.5.2 Released**
 * Added publishing of REST resources under SSL only (configurable, deactivated by default) - see the [doc](http://www.sapia-oss.org/projects/corus/rest.html#SSL-enforcing).
 * Added optional enforcement of authentication for all REST resources (disabled by default).
 * Now sending kill -15 signal to process when it does not "seem" to response to softkill from Corus. The ultimate kill when all attempts have failed will still be kill -9.
