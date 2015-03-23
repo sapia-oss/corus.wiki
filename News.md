@@ -1,3 +1,9 @@
+**2015-03-22: Corus 4.6.4 Released**
+* New Features:
+  * Support for listing and killing/restarting/suspending processes using port range patterns.
+    * kill -pr http:*, kill -pr http:8100, ps -pr http:*, etc.
+  * Support for per-process timeout configured in corus.xml (e.g.: <process pollTimeout="120" ...>). This acts as override for value specified in corus.properties (i.e.: corus.process.timeout). 
+
 **2015-03-16: Corus 4.6 Released**
 * New Features:
   * Packaged deployment script support (deployment scripts executed on the server-side: pre-deploy, post-deploy, rollback)
