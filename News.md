@@ -1,3 +1,16 @@
+**2015-09-17: Corus 4.8 Released**
+* Diagnostic API: the idea is to leverage Corus in order to perform post-deployment health-check of processes (and later on during their lifetime).
+  * Early failure detection through probing locally running processes after startup (see here for a hint about how that’s done);
+  * scanning of Corus' internal task manager log, for detecting deployment errors and minimizing the time required to reach a diagnostic;
+  * probing of internal components to make sure concurrent activity that may impact diagnostic is taken into account (deployments are given time to complete, processes are given time to start, etc.);
+  * clients need connecting with only a single Corus node in order to obtain cluster-wide diagnostic data;
+  * diagnostic outcome for a whole cluster reduced to a single HTTP status code (without hiding underlying details), allowing for simple client-side logic and quick integration into existing CI/CD infrastructure.
+  * Automatic diagnostic supported for some operations (deploy, rollback, etc.): this leverages the diagnostic functionality above as part of the operations supporting the functionality.
+* Support for logical partitioning of clusters, to allow targeting subsets of a cluster, potentially determined through tag inclusion/exclusion filters.
+* Some other goodies:
+  * Error tolerance: support tolerating errors up to a certain number of them when deploying, in order to avoid prematurely aborting deployments.
+  * Asynchronous execution of certain operations, with completion polling (see here for details).
+
 **2015-03-22: Corus 4.6.4 Released**
 * New Features:
   * Support (CLI + API) for listing and killing/restarting/suspending processes using port range patterns.
