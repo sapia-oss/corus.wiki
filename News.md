@@ -1,3 +1,12 @@
+**2016-02-21: Corus 5.0 Released**
+* Docker integration: Corus distribution/process abstraction mapped to Docker images/containers. Allows using Corus for managing distributed Docker daemons, and their corresponding images/containers.
+* NUMA integration: automatic load-balancing of started processes over available NUMA nodes.
+* Corus clustering protocol now built on Gossip approach: way simpler, way more robust.
+* Audit support: a separate audit log file is created under $CORUS_HOME/logs
+* Corus interop protocol wire format now uses protobuf by default (instead of SOAP).
+* New Chef Cookbook uploaded to Chef Supermarket.
+* Process health-check now includes using diagnostic functionality.
+
 **2015-09-17: Corus 4.8 Released**
 * Diagnostic API: the idea is to leverage Corus in order to perform post-deployment health-check of processes (and later on during their lifetime).
   * Early failure detection through probing locally running processes after startup (see here for a hint about how that’s done);
