@@ -6,7 +6,7 @@
 * Corus interop protocol wire format now uses protobuf by default (instead of SOAP).
 * New Chef Cookbook uploaded to Chef Supermarket.
 * Process health-check now includes using diagnostic functionality.
-* Corus Guide ported from PDF to HTML (available on Corus website)
+* Corus Guide ported from PDF to HTML (available on Corus website).
 * Corus IOP client classes/interfaces modified to be independent of wire format (introduction of Protobuf as a wire format forced this change).
 
 **2015-09-17: Corus 4.8 Released**
