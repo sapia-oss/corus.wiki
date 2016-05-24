@@ -1,3 +1,10 @@
+**2016-05-23: Corus 5.0.4 Released**
+* Fix issue with ``match`` command when executed in post-deploy script
+* Fix ``kill`` command that was not blocking with the option -w
+
+**2016-05-03: Corus 5.0.3 Released**
+* Added http content chunking to fix deployment issue with large files
+
 **2016-02-21: Corus 5.0 Released**
 * Docker integration: Corus distribution/process abstraction mapped to Docker images/containers. Allows using Corus for managing distributed Docker daemons, and their corresponding images/containers.
 * NUMA integration: automatic load-balancing of started processes over available NUMA nodes.
