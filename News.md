@@ -1,3 +1,6 @@
+**2016-06-17: Corus 5.0.5 Released**
+* Fix memory leak issue with the internal task logging system
+
 **2016-05-23: Corus 5.0.4 Released**
 * Fix issue with ``match`` command when executed in post-deploy script
 * Fix ``kill`` command that was not blocking with the option -w
