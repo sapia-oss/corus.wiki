@@ -1,6 +1,9 @@
 **2016-06-17: Corus 5.1 Released**
 * Improved cascading protocol: clustered deployment now only involves targeted nodes (no untargeted nodes serving as transmission nodes anymore). Speeds up deployment over larger clusters significantly. 
+* Improved repo server/client integration: deployement requests are buffered to give time to client to manifest themselves and give a change to the cascading mechanism to kick in.
 * Fix infinite blocking on socket.connect(addr, timeout) in the AWS (in the context of elastic instances), despite timeout > 0. Connection now being attempted in a separate thread.
+* Improved server logs for better diagnostics.
+* Added auto-broadcast to prevent split brain situations: solitary nodes will start broadcasting their presence every 30 seconds by default.
 
 **2016-06-17: Corus 5.0.5 Released**
 * Fix memory leak issue with the internal task logging system
