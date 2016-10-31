@@ -1,3 +1,7 @@
+**2016-06-17: Corus 5.1 Released**
+* Improved cascading protocol: clustered deployment now only involves targeted nodes (no untargeted nodes serving as transmission nodes anymore). Speeds up deployment over larger clusters significantly. 
+* Fix infinite blocking on socket.connect(addr, timeout) in the AWS (in the context of elastic instances), despite timeout > 0. Connection now being attempted in a separate thread.
+
 **2016-06-17: Corus 5.0.5 Released**
 * Fix memory leak issue with the internal task logging system
 
