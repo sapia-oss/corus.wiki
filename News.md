@@ -1,3 +1,7 @@
+**2016-11-06: Corus 5.1.2 Released**
+* Pre-deploy script now optional in the context of repo client nodes.
+* Fix ripple restart was not taking into account process timestamp.
+
 **2016-11-05: Corus 5.1.1 Released**
 * Process execution now disabled by default on repo server nodes.
 * Packaged script execution now enabled by default on repo client nodes.
