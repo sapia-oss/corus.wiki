@@ -1,3 +1,7 @@
+**2016-11-05: Corus 5.1.1 Released**
+* Process execution now disabled by default on repo server nodes.
+* Packaged script execution now enabled by default on repo client nodes.
+
 **2016-10-30: Corus 5.1 Released**
 * Improved cascading protocol: clustered deployment now only involves targeted nodes (no untargeted nodes serving as transmission nodes anymore). Speeds up deployment over larger clusters significantly. 
 * Improved repo server/client integration: deployment requests are buffered to give time to client to manifest themselves and give a change to the cascading mechanism to kick in.
