@@ -1,3 +1,6 @@
+**2017-01-31: Corus 5.1.4 Released**
+* Stabilization of cluster management in bad network conditions (cloud)
+
 **2016-11-06: Corus 5.1.2 Released**
 * Pre-deploy script now optional in the context of repo client nodes.
 * Fix ripple restart was not taking into account process timestamp.
